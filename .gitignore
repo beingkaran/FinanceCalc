@@ -1,0 +1,20 @@
+node_modules/
+.expo/
+dist/
+web-build/
+.DS_Store
+
+# EAS
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+android/
+ios/
+
+# Local env
+.env
+.env.local
+.env*.local
